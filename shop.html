@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>SleekSimplicity - Shop</title>
+    <link rel="stylesheet" href="css/shop.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat"
+    />
+
+    <script>
+      function addToCart() {
+        alert("Product was added to cart.");
+      }
+
+      function tshirtInfo() {
+        var tshirtInfo = document.getElementById("tshirtInfo");
+        var section = document.getElementById("tshirtSection");
+        var moreInfoButton = document.getElementById("tshirtButton");
+
+        tshirtInfo.style.display =
+          tshirtInfo.style.display === "block" ? "none" : "block";
+        section.style.height =
+          tshirtInfo.style.display === "none" ? "576px" : "auto";
+        moreInfoButton.innerText =
+          tshirtInfo.style.display === "none" ? "More Info" : "Less Info";
+      }
+
+      function trousersInfo() {
+        var trousersInfo = document.getElementById("trousersInfo");
+        var section = document.getElementById("trousersSection");
+        var moreInfoButton = document.getElementById("trousersButton");
+
+        trousersInfo.style.display =
+          trousersInfo.style.display === "block" ? "none" : "block";
+        section.style.height =
+          trousersInfo.style.display === "none" ? "576px" : "auto";
+        moreInfoButton.innerText =
+          trousersInfo.style.display === "none" ? "More Info" : "Less Info";
+      }
+
+      function socksInfo() {
+        var socksInfo = document.getElementById("socksInfo");
+        var section = document.getElementById("socksSection");
+        var moreInfoButton = document.getElementById("socksButton");
+
+        socksInfo.style.display =
+          socksInfo.style.display === "block" ? "none" : "block";
+        section.style.height =
+          socksInfo.style.display === "none" ? "576px" : "auto";
+        moreInfoButton.innerText =
+          socksInfo.style.display === "none" ? "More Info" : "Less Info";
+      }
+
+      function shoesInfo() {
+        var shoesInfo = document.getElementById("shoesInfo");
+        var section = document.getElementById("shoeSection");
+        var moreInfoButton = document.getElementById("shoesButton");
+
+        shoesInfo.style.display =
+          shoesInfo.style.display === "block" ? "none" : "block";
+        section.style.height =
+          shoesInfo.style.display === "none" ? "576px" : "auto";
+        moreInfoButton.innerText =
+          shoesInfo.style.display === "none" ? "More Info" : "Less Info";
+      }
+    </script>
+  </head>
+
+  <body>
+    <header><h1>SleekSimplicity</h1></header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="my_section" id="tshirtSection">
+        <img
+          id="tshirt"
+          src="https://img.sonofatailor.com/images/customizer/product/White_O_Crew_Regular_NoPocket-bc4d0212-c148-4523-b49c-284e948e0e07.jpg?tr=w-450,c-at_max"
+          alt="T-shirt"
+        />
+        <p>Plain White T-shirt - €50.00</p>
+        <button class="cart" onclick="addToCart()">Add to Cart</button>
+        <button class="more" id="tshirtButton" onclick="tshirtInfo()">
+          More Info
+        </button>
+        <br /><br /><br />
+        <p class="info" id="tshirtInfo">
+          This is a basic high-quality t-shirt made from 100% long staple Supima
+          cotton. Supima cotton is a natural fiber and, therefore, biodegradable
+          for an earth-friendly end of life. It's simplistic design allows it to
+          match with every other product in our catalogue.
+        </p>
+      </section>
+
+      <section class="my_section" id="trousersSection">
+        <img id="trousers" src="images/trousers.jpg" alt="Trousers" />
+        <p>Black Trousers - €25.00</p>
+        <button class="cart" onclick="addToCart()">Add to Cart</button>
+        <button class="more" id="trousersButton" onclick="trousersInfo()">
+          More Info
+        </button>
+        <br /><br /><br />
+        <p class="info" id="trousersInfo">
+          These are classic trousers made from 65% Polyester and 35% Cotton. It
+          includes 2 hip pockets and 1 back pocket with a front zip and button
+          at waistband fastening. It's simplistic design allows it to match with
+          every other product in our catalogue.
+        </p>
+      </section>
+
+      <section class="my_section" id="socksSection">
+        <img
+          id="socks"
+          src="https://plumorganics.co.nz/cdn/shop/products/Men_s-Business-Socks-Black-Front-1.jpg?v=1631834927&width=1800"
+          alt="Socks"
+        />
+        <p>Black Socks - €15.00</p>
+        <button class="cart" onclick="addToCart()">Add to Cart</button>
+        <button class="more" id="socksButton" onclick="socksInfo()">
+          More Info
+        </button>
+        <br /><br /><br />
+        <p class="info" id="socksInfo">
+          This soft sock rises to low-calf rise and has a soft ribbed leg
+          opening. Mindfully made and crafted in breathable organically grown
+          bamboo, this everyday essential is soft, simple and sustainable.
+          Organically grown bamboo is highly breathable and comfy, making it
+          perfect for garments that sit close to the skin. This style is
+          naturally eco-friendly, moisture-wicking and hypoallergenic.
+        </p>
+      </section>
+
+      <section class="my_section" id="shoeSection">
+        <img
+          id="shoes"
+          src="https://olukai.com/cdn/shop/files/10455_WBWB_101_M_Lae_ahiLiIli_BrightWhite.jpg?v=1701300781"
+          alt="Shoes"
+        />
+        <p>White Shoes - €120.00</p>
+        <button class="cart" onclick="addToCart()">Add to Cart</button>
+        <button class="more" id="shoesButton" onclick="shoesInfo()">
+          More Info
+        </button>
+        <br /><br /><br />
+        <p class="info" id="shoesInfo">
+          Uncompromised comfort combines best-in-class construction with
+          waterproof leather to put a sophisticated spring in your step. These
+          sneakers will ensure you stay dry and stylish in any weather. We use
+          natural, high-character leathers so hues and color tones can vary
+          slightly from pair to pair.
+        </p>
+      </section>
+    </main>
+
+    <footer>&copy; Max Shah - Web Design - Home Assignment 2024</footer>
+  </body>
+</html>
+
+<!-- Reference to these websites for images and info-->
+<!-- https://www.sonofatailor.com/product/cotton-t-shirt -->
+<!-- https://www.simonjersey.com/classic-mens-flat-front-trouser-unhemmed-black-p2428 -->
+<!-- https://plumorganics.co.nz/products/boody-socks-mens-business-blck-11-14 -->
+<!-- https://olukai.com/products/laeahi-li-ili-mens-leather-sneakers-bright-white?variant=40444401942627 -->

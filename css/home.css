@@ -1,0 +1,117 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+header {
+	width: 98%;
+	padding: 1%;
+	background-color: white;
+	height:70px;
+	text-align: center;
+	color: black;
+    font-size: 25px;
+    font-family: "montserrat";
+    font-weight: 600;
+}
+
+body {
+    font-family: "montserrat";
+    font-weight: 600;
+}
+
+nav {
+	background-color: white;
+	width: 99%;
+    text-align: center;
+    padding: 0.5%;
+    border-block: 3px solid black;
+}
+
+nav ul li {
+	display: inline-block;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    line-height: 50px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 30px;
+    padding: 10px;
+    margin-right: 20px;;
+}
+
+nav ul li a:hover {
+    color: white;
+    text-decoration: none;
+    border-style: solid;
+    border-color: black;
+    border-radius: 30px;
+    padding: 10px;
+    margin-right: 20px;
+    background-color: black;
+}
+
+main {
+    float: left;
+    background-color: #e7e7e7;
+    width: 100%;
+    padding-block: 4px;
+}
+
+main a:hover .my_section {
+    background-color: rgb(205, 203, 206);
+}
+
+.my_section {
+    width: 46%;
+    padding: 1%;
+    background-color: white;
+    float: left;
+    margin: 1%;
+    color: black;
+    height: 250px;
+    border-radius: 10px;
+}
+
+#text p {
+    font-size: 40px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#shop p {
+   font-size: 50px;
+   margin-top: 90px;
+   margin-left: 47%;
+}
+
+#gallery p {
+    font-size: 50px;
+    margin-top: 90px;
+    margin-left: 47%;
+}
+
+#contact p {
+    font-size: 50px;
+    margin-top: 90px;
+    margin-left: 47%;
+ }
+
+.my_section img {
+    float: left;
+    height: 250px;
+}
+
+footer {
+    width: 98%;
+    padding: 1%;
+    background-color: white;
+    text-align: center;
+    font-size: 18px;
+    float: left;
+    color: black;
+    border-block: 3px solid black;
+}

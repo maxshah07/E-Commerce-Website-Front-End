@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>SleekSimplicity - Contact Us</title>
+    <link rel="stylesheet" href="css/contact.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Montserrat"
+    />
+  </head>
+
+  <body>
+    <header><h1>SleekSimplicity</h1></header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <button id="hideMenu">Hide Menu</button>
+
+      <section class="contactFormSection">
+        <h2 class="heading-contact">Contact us</h2>
+
+        <form
+          id="contactForm"
+          action="mailto:max.shah.i81130@mcast.edu.mt?Subject=Customer%20Comment"
+          method="post"
+          enctype="text/plain"
+        >
+          <label for="full_name">Full Name</label>
+          <input
+            type="text"
+            name="Full name"
+            id="full_name"
+            placeholder="Your full name..."
+          />
+
+          <label for="email">Email</label>
+          <input
+            type="email"
+            name="E-mail"
+            id="email"
+            placeholder="Your email..."
+          />
+
+          <label for="number">Contact number</label>
+          <input
+            type="text"
+            name="Contact Number"
+            id="number"
+            placeholder="Your contact number..."
+          />
+
+          <label for="comments">Comment</label>
+          <textarea
+            rows="5"
+            name="Comment"
+            id="comments"
+            placeholder="Write you comment here..."
+          ></textarea>
+
+          <input type="submit" class="submit_btn" value="Send" />
+        </form>
+      </section>
+    </main>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="scripts/contact.js"></script>
+  </body>
+</html>
